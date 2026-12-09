@@ -1,0 +1,146 @@
+{
+  "spacing": 16,
+  "margin-top": 4,
+  "modules-center": [
+    "clock",
+    "hyprland/workspaces",
+    "mpris",
+    "wireplumber",
+    "backlight",
+    "bluetooth",
+    "network",
+    "idle_inhibitor",
+    "tray",
+    "battery",
+    "custom/notification",
+    "hyprland/language"
+  ], 
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "format-icons": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5"
+  },
+  "persistent-workspaces": {
+    "*": 5
+    }
+  },
+  "mpris": {
+    "format": " {dynamic} ",
+    "format-paused": " {dynamic} ",
+    "max-length": 16,
+    "tooltip": false
+  },  
+  "bluetooth": {
+    "format": " {status}",
+    "format-disabled": "󰂲 disabled",
+    "format-connected": " {device_alias}",
+    "format-connected-battery": " {device_alias} {device_battery_percentage}%",
+    "on-click": "rfkill toggle bluetooth",
+    "on-click-right": "blueman-manager",
+    "max-length": 8,
+    "tooltip": false
+  },
+  "wireplumber": {
+    "format": "{icon} {volume}",
+    "format-muted": " {volume}",
+    "format-icons": {
+      "default": ["", "", ""]
+    },
+    "scroll-step": 5,
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "pavucontrol -t 3",
+    "tooltip": false
+  },
+  "backlight": {
+    "format": "{icon} {percent}",
+    "format-icons": ["󰃟"],
+    "scroll-step": 5,
+    "on-click": "pkill hyprsunset || hyprsunset",
+    "tooltip": false
+  },
+  "network": {
+    "interface": "wlp1s0",
+    "format": "",
+    "format-disabled": "",
+    "format-wifi": "{icon} {essid}",
+    "format-icons": [
+      "󰤯",
+      "󰤟",
+      "󰤢",
+      "󰤥",
+      "󰤨"  
+    ],
+    "format-ethernet": "󰈀 {ipaddr}",
+    "max-length": 10,
+    "on-click": "rfkill toggle wifi",
+    "on-click-right": "nm-connection-editor",
+    "tooltip": false
+  },
+  "idle_inhibitor": {
+      "format": "{icon}",
+      "format-icons": {
+          "activated": "",
+          "deactivated": ""
+      }
+  },
+  "tray": {
+    "icon-size": 18,
+    "spacing": 16
+  },
+  "hyprland/language": {
+    "format-en": "en",
+    "format-ru": "ru",
+    "on-click": "hyprctl switchxkblayout at-translated-set-2-keyboard next"
+  },
+  "battery": {
+    "bat": "BAT0",
+    "interval": 60,
+    "format": "{icon} {capacity}",
+    "format-icons": {
+        "default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+        "charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
+    }
+  },
+  "clock": {
+    "interval": 60,
+    "format": "{:%H:%M}",
+    "format-alt": "{:L%a %d %B}",
+    "locale": "ru_RU.UTF-8",
+    "tooltip-format": "<span font='JetBrainsMono Nerd Font Propo'>{calendar}</span>",
+        "actions": {
+        "on-scroll-up": "shift_down",
+        "on-scroll-down": "shift_up"
+    },
+    "calendar": {
+      "mode": "month",
+      "format": {
+          "months":"<span color='#ebdbb2'><b>{}</b></span>",
+          "today": "<span color='#98971a'><b><u>{}</u></b></span>"
+        }
+    }
+  },
+  "custom/notification": {
+  "tooltip": false,
+  "format": "{icon}",
+  "format-icons": {
+    "notification": "<span foreground='#d65d0e'><sup></sup></span>",
+    "none": "",
+    "dnd-notification": "<span foreground='#d65d0e'><sup></sup></span>",
+    "dnd-none": "",
+    "inhibited-notification": "<span foreground='#d65d0e'><sup></sup></span>",
+    "inhibited-none": "",
+    "dnd-inhibited-notification": "<span foreground='#d65d0e'><sup></sup></span>",
+    "dnd-inhibited-none": ""
+  },
+  "return-type": "json",
+  "exec-if": "which swaync-client",
+  "exec": "swaync-client -swb",
+  "on-click": "swaync-client -t -sw",
+  "on-click-right": "swaync-client -d -sw",
+  "escape": true
+}
+}
