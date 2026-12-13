@@ -7,7 +7,6 @@
     "mpris",
     "wireplumber",
     "backlight",
-    "bluetooth",
     "network",
     "idle_inhibitor",
     "tray",
@@ -17,6 +16,7 @@
   ], 
   "hyprland/workspaces": {
     "format": "{name}",
+    "tooltip": false,
     "format-icons": {
       "1": "1",
       "2": "2",

@@ -26,5 +26,5 @@ hl.gesture({
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
 hl.device({
     name        = "logitech-g102-lightsync-gaming-mouse",
-    sensitivity = -0.4,
+    sensitivity = -0.7,
 })

@@ -1,7 +1,7 @@
 local s = require("modules.env")
 
 local closeWindowBind = hl.bind(s.mainMod .. " + Q", hl.dsp.window.close())
-hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region"))
+hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region -o ~/media/Screenshots"))
 hl.bind(s.mainMod .. " + Return", hl.dsp.exec_cmd(s.terminal))
 hl.bind(s.mainMod .. " + W", hl.dsp.exec_cmd(s.browser))
 hl.bind(s.mainMod .. " + E", hl.dsp.exec_cmd(s.editor))
