@@ -107,6 +107,13 @@ hl.window_rule({
     size   = "900 500"
 })
 
+hl.window_rule({
+    name   = "mpv-float",
+    match  = { class = "mpv" },
+    float  = true,
+    center = true
+})
+
 hl.layer_rule({
     name = "swaync-control-center",
     match = { namespace = "swaync-control-center" },

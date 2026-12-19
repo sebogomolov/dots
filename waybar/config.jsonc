@@ -7,16 +7,16 @@
     "mpris",
     "wireplumber",
     "backlight",
+    "bluetooth",
     "network",
     "idle_inhibitor",
     "tray",
-    "battery",
     "custom/notification",
+    "battery",
     "hyprland/language"
   ], 
   "hyprland/workspaces": {
     "format": "{name}",
-    "tooltip": false,
     "format-icons": {
       "1": "1",
       "2": "2",
@@ -26,7 +26,8 @@
   },
   "persistent-workspaces": {
     "*": 5
-    }
+    },
+  "tooltip": false
   },
   "mpris": {
     "format": " {dynamic} ",
@@ -35,14 +36,13 @@
     "tooltip": false
   },  
   "bluetooth": {
-    "format": " {status}",
-    "format-disabled": "󰂲 disabled",
+    "format": "",
+    "format-disabled": "󰂲",
     "format-connected": " {device_alias}",
     "format-connected-battery": " {device_alias} {device_battery_percentage}%",
     "on-click": "rfkill toggle bluetooth",
     "on-click-right": "blueman-manager",
-    "max-length": 8,
-    "tooltip": false
+    "max-length": 8
   },
   "wireplumber": {
     "format": "{icon} {volume}",
@@ -77,24 +77,26 @@
     "format-ethernet": "󰈀 {ipaddr}",
     "max-length": 10,
     "on-click": "rfkill toggle wifi",
-    "on-click-right": "nm-connection-editor",
-    "tooltip": false
+    "on-click-right": "nm-connection-editor"
   },
   "idle_inhibitor": {
       "format": "{icon}",
       "format-icons": {
           "activated": "",
           "deactivated": ""
-      }
+      },
+      "tooltip": false
   },
   "tray": {
     "icon-size": 18,
-    "spacing": 16
+    "spacing": 16,
+    "tooltip": false
   },
   "hyprland/language": {
     "format-en": "en",
     "format-ru": "ru",
-    "on-click": "hyprctl switchxkblayout at-translated-set-2-keyboard next"
+    "on-click": "hyprctl switchxkblayout at-translated-set-2-keyboard next",
+    "tooltip": false
   },
   "battery": {
     "bat": "BAT0",
@@ -103,7 +105,8 @@
     "format-icons": {
         "default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
         "charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
-    }
+    },
+    "tooltip": false
   },
   "clock": {
     "interval": 60,
