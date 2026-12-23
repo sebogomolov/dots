@@ -12,6 +12,7 @@
     "idle_inhibitor",
     "tray",
     "custom/notification",
+    "custom/weather",
     "battery",
     "hyprland/language"
   ], 
@@ -32,8 +33,7 @@
   "mpris": {
     "format": " {dynamic} ",
     "format-paused": " {dynamic} ",
-    "max-length": 16,
-    "tooltip": false
+    "max-length": 16
   },  
   "bluetooth": {
     "format": "",
@@ -145,5 +145,10 @@
   "on-click": "swaync-client -t -sw",
   "on-click-right": "swaync-client -d -sw",
   "escape": true
-}
+},
+  "custom/weather": {
+  "exec": "~/.config/waybar/scripts/weather.sh",
+  "return-type": "json",
+  "interval": 600
+  }
 }

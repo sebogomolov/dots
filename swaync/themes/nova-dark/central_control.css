@@ -44,7 +44,7 @@
 
 .control-center .notification-row .notification-background .notification .notification-content {
   margin: 6px;
-  padding: 8px 6px 2px 2px;
+  padding: 14px;
 }
 
 .control-center .notification-row .notification-background .notification > *:last-child > * {
@@ -70,7 +70,7 @@
 
 .control-center .notification-row .notification-background .close-button {
   background: transparent;
-  border-radius: 6px;
+  border-radius: 50px;
   color: @text;
   margin: 0px;
   padding: 4px;

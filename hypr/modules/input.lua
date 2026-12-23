@@ -25,6 +25,6 @@ hl.gesture({
 -- Example per-device config
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
 hl.device({
-    name        = "logitech-g102-lightsync-gaming-mouse",
+    name        = "madlions-wireless-mouse--1k-dongle",
     sensitivity = -0.7,
 })
